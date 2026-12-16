@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795298735646",
+    "project_id": "imposter-das-geheime-wor-73232",
+    "storage_bucket": "imposter-das-geheime-wor-73232.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795298735646:android:85306f2d6ba8fb333f700f",
+        "android_client_info": {
+          "package_name": "de.example.imposter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyA9GYzioMyqC8M0D1nbxHWLWW4bFYLH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
